@@ -75,15 +75,15 @@ https://t.me/ryukinotes/23
 - If you are using KernelSU, you need to disable Unmount Modules by Default in KernelSU app settings and install https://github.com/KernelSU-Modules-Repo/meta-overlayfs or https://github.com/KernelSU-Modules-Repo/magic_mount_rs or https://github.com/KernelSU-Modules-Repo/hybrid_mount or https://github.com/maxsteeel/nomount first depending on ROM compatibility
 - Download the right module according to your device architecture and Android version:
   - arm64-v8a Minimum SDK 30: https://move2link.co/b6eb52f
-  - arm64-v8a Minimum SDK 29: https://move2link.co/f26023e
+  - arm64-v8a Minimum SDK 29: https://move2link.co/43fff6d
   - arm64-v8a + dummy armeabi-v7a Minimum SDK 30: https://move2link.co/b3cef73
-  - arm64-v8a + dummy armeabi-v7a Minimum SDK 28: (Please tell me if you need it)
-  - armeabi-v7a Minimum SDK 30: https://move2link.co/20871db
-  - armeabi-v7a Minimum SDK 28: https://move2link.co/4e9c0ac
-  - x86_64 Minimum SDK 30: (Please tell me if you need it)
-  - x86_64 Minimum SDK 28: (Please tell me if you need it)
-  - x86 Minimum SDK 30: (Please tell me if you need it)
-  - x86 Minimum SDK 28: (Please tell me if you need it)
+  - arm64-v8a + dummy armeabi-v7a Minimum SDK 28: https://move2link.co/7c9ccf0
+  - armeabi-v7a Minimum SDK 30: https://move2link.co/bbda388
+  - armeabi-v7a Minimum SDK 28: https://move2link.co/a36419b
+  - x86_64 Minimum SDK 30: https://move2link.co/3e3b8f8
+  - x86_64 Minimum SDK 28: https://move2link.co/450c270
+  - x86 Minimum SDK 30: https://move2link.co/71ae6c3
+  - x86 Minimum SDK 28: https://move2link.co/3df6c18
 - Install the module via Magisk app or Kitsune Mask app or KernelSU app or Apatch app or Recovery if Magisk or Kitsune Mask installed
 - Reboot
 - If you are using KernelSU, you need to allow superuser list manually all package name listed in package.txt (and your home launcher app also) (enable show system apps) and reboot afterwards
